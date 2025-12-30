@@ -1,0 +1,8 @@
+2025-12-30 16:08:01 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-12-30 16:08:01 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-12-30 16:08:02 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-12-30 16:08:02 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-12-30 16:08:03 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-12-30 16:08:03 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-12-30 16:08:03 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-12-30 16:08:05 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
